@@ -1,0 +1,30 @@
+# Python Tetris
+
+As a hobby/educational project, I’ve developed a simplified version of Tetris
+in Python to gain some experience with the programming language
+and some of its basic functions.
+
+## Features
+
+- Piece generation
+- Piece rotation
+- Collision detection
+- Line clearing
+- Score system
+- Game Logic
+- Keyboard controls
+
+## Technologies
+
+- Python 3.12
+- Pygame
+
+## What I learned
+
+- Object-oriented programming
+- Game state management
+- Event handling
+- Collision detection
+- Working with external libraries
+- Structuring a Python project
+- Basic UI design on Python/Pygame
