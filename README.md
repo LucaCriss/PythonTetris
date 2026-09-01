@@ -26,5 +26,11 @@ and some of its basic functions.
 - Event handling
 - Collision detection
 - Working with external libraries
+
+- ## Screen shots of the game
+![Screen shot 1](./PyTetrisScreenshots/tetrisScreenshot1.png)
+![Screen shot 2](./PyTetrisScreenshots/tetrisScreenshot2.png)
+![Screen shot 3](./PyTetrisScreenshots/tetrisScreenshot3.png)
+
 - Structuring a Python project
 - Basic UI design on Python/Pygame
