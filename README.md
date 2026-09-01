@@ -13,6 +13,8 @@ and some of its basic functions.
 - Score system
 - Game Logic
 - Keyboard controls
+- music
+- game sounds
 
 ## Technologies
 
